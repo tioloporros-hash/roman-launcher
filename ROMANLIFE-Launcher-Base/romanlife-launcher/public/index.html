@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ROMANLIFE III</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="launcher">
+    <header class="hero">
+      <p class="eyebrow">IMPERIUM ROMANUM</p>
+      <h1>ROMANLIFE III</h1>
+      <p class="subtitle">Tu historia comienza en Roma.</p>
+      <div class="version" id="version">MINECRAFT 1.16.5 · FORGE 36.2.42</div>
+    </header>
+
+    <section class="panel">
+      <h2>Cuenta del jugador</h2>
+      <p id="account">No has iniciado sesión.</p>
+
+      <button id="microsoft" type="button">
+        Iniciar sesión con Microsoft
+      </button>
+
+      <div class="separator">O UTILIZA UNA CUENTA OFFLINE</div>
+
+      <label for="username">Nombre de jugador</label>
+      <input
+        id="username"
+        type="text"
+        maxlength="16"
+        placeholder="Tu nombre"
+        autocomplete="off"
+      >
+
+      <button id="offline" type="button" class="secondary">
+        Entrar en modo offline
+      </button>
+
+      <p class="warning">
+        El modo offline no verifica la propiedad de una cuenta.
+        Solo debe utilizarse en servidores configurados y protegidos
+        específicamente para ello.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Estado del modpack</h2>
+      <p id="packver">MODPACK · Consultando...</p>
+
+      <progress id="progress" value="0" max="100"></progress>
+      <p id="progressText">0%</p>
+
+      <button id="update" type="button">
+        ACTUALIZAR MODPACK
+      </button>
+    </section>
+
+    <section class="panel">
+      <h2>Entrar en ROMANLIFE</h2>
+      <p id="status">Esperando instrucciones...</p>
+
+      <button id="play" type="button" class="play-button">
+        JUGAR
+      </button>
+    </section>
+
+    <footer>
+      <p>ROMANLIFE III · FORGE 1.16.5</p>
+      <a
+        href="https://github.com/tioloporros-hash/roman-launcher"
+        id="github"
+      >
+        Repositorio oficial
+      </a>
+    </footer>
+  </main>
+
+  <script src="./renderer.js"></script>
+</body>
+</html>
