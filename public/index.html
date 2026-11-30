@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ROMANLIFE III</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">✦</div>
+        <div><strong>ROMANLIFE III</strong><small>IMPERIUM ROMANUM</small></div>
+      </div>
+      <nav class="tabs">
+        <button class="tab active" data-tab="home">⌂ <span>Inicio</span></button>
+        <button class="tab" data-tab="mods">▦ <span>Mods</span></button>
+        <button class="tab" data-tab="settings">⚙ <span>Ajustes</span></button>
+        <button class="tab" data-tab="account">♙ <span>Cuenta</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <span class="online-dot"></span><span>FORGE 36.2.42</span>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div><span class="eyebrow">IMPERIUM ROMANUM</span><h1 id="pageTitle">Inicio</h1></div>
+        <div class="profile-chip"><span class="avatar">♙</span><span id="topUsername">Sin sesión</span></div>
+      </header>
+
+      <section class="view active" id="view-home">
+        <div class="hero-card">
+          <div class="hero-copy">
+            <span class="eyebrow">TU HISTORIA COMIENZA AQUÍ</span>
+            <h2>ROMANLIFE <em>III</em></h2>
+            <p>Forja tu destino. Construye tu legado. Roma te espera.</p>
+            <div class="version-pill" id="version">MINECRAFT 1.16.5 · FORGE 36.2.42</div>
+          </div>
+          <div class="hero-emblem">SP<br><small>QR</small></div>
+        </div>
+
+        <div class="login-card panel" id="loginCard">
+          <div><span class="eyebrow">PRIMER ACCESO</span><h3>Bienvenido a ROMANLIFE</h3><p>Inicia sesión una vez. El launcher recordará tu cuenta en este equipo.</p></div>
+          <div class="login-actions">
+            <button id="microsoft" class="button gold">Iniciar sesión con Microsoft</button>
+            <div class="offline-row"><input id="username" maxlength="16" placeholder="Nombre para modo offline"><button id="offline" class="button secondary">Entrar offline</button></div>
+          </div>
+        </div>
+
+        <div class="home-grid">
+          <article class="panel status-panel">
+            <span class="eyebrow">ESTADO DEL IMPERIO</span><h3 id="packver">Consultando modpack...</h3>
+            <p id="status">Esperando instrucciones...</p>
+            <progress id="progress" value="0" max="100"></progress><div class="progress-label" id="progressText">0%</div>
+            <button id="update" class="button secondary">Buscar actualizaciones</button>
+          </article>
+          <article class="panel play-panel">
+            <span class="eyebrow">PREPARADO PARA JUGAR</span><h3>Entra en tu mundo</h3>
+            <p>Minecraft 1.16.5 · Forge 36.2.42</p>
+            <button id="play" class="button play-button">JUGAR <span>➜</span></button>
+          </article>
+        </div>
+      </section>
+
+      <section class="view" id="view-mods">
+        <div class="section-heading"><div><span class="eyebrow">CONTENIDO INSTALADO</span><h2>Biblioteca de mods</h2><p>Archivos .jar encontrados en tu instalación de ROMANLIFE.</p></div><button id="refreshMods" class="button secondary">Actualizar lista</button></div>
+        <div class="panel mods-panel"><div class="mods-summary"><strong id="modsCount">0 mods</strong><span>Carpeta local del modpack</span></div><div id="modsList" class="mods-list"><p class="muted">Cargando mods...</p></div></div>
+      </section>
+
+      <section class="view" id="view-settings">
+        <div class="section-heading"><div><span class="eyebrow">PERSONALIZA TU EXPERIENCIA</span><h2>Ajustes</h2><p>Configura los recursos que utilizará Minecraft.</p></div></div>
+        <div class="panel setting-card"><div><h3>Memoria RAM</h3><p>Memoria máxima reservada para Minecraft. Recomendado: 4 GB con tu equipo actual.</p></div><div class="setting-control"><select id="ramSelect"><option value="3">3 GB</option><option value="4">4 GB</option><option value="5">5 GB</option><option value="6">6 GB</option><option value="7">7 GB</option><option value="8">8 GB</option></select><button id="saveSettings" class="button gold">Guardar ajustes</button></div></div>
+        <p id="settingsStatus" class="muted"></p>
+      </section>
+
+      <section class="view" id="view-account">
+        <div class="section-heading"><div><span class="eyebrow">IDENTIDAD DEL JUGADOR</span><h2>Cuenta</h2><p>Tu identidad para acceder a ROMANLIFE III.</p></div></div>
+        <div class="panel account-card"><div class="account-avatar">♙</div><div class="account-info"><h3 id="accountName">Sin iniciar sesión</h3><p id="accountType">No hay ninguna cuenta conectada.</p></div><button id="logout" class="button danger">Cerrar sesión</button></div>
+      </section>
+
+      <footer>ROMANLIFE III <span>·</span> FORGE 1.16.5 <span>·</span> <a href="#" id="github">Repositorio oficial</a></footer>
+    </main>
+  </div>
+  <script src="./renderer.js"></script>
+</body>
+</html>

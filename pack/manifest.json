@@ -1,0 +1,416 @@
+{
+    "packName":  "ROMANLIFE III",
+    "packVersion":  "1.0.1",
+    "minecraft":  "1.16.5",
+    "forge":  "36.2.42",
+    "mods":  [
+                 {
+                     "file":  "alexsmobs-1.12.1.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/alexsmobs-1.12.1.jar",
+                     "size":  18135643,
+                     "sha1":  "87411ae04536cc1a9cb731df12462ad58b39de51"
+                 },
+                 {
+                     "file":  "appleskin-forge-mc1.16.x-2.4.0.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/appleskin-forge-mc1.16.x-2.4.0.jar",
+                     "size":  47735,
+                     "sha1":  "556ba3ebdb401e0833e7151e7a7bca5f8fdac160"
+                 },
+                 {
+                     "file":  "Aquaculture-1.16.5-2.1.23.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/Aquaculture-1.16.5-2.1.23.jar",
+                     "size":  551038,
+                     "sha1":  "0ad71497b1aaa04f2f2610dc61233cbf7e4d14fd"
+                 },
+                 {
+                     "file":  "architectury-1.32.68.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/architectury-1.32.68.jar",
+                     "size":  551889,
+                     "sha1":  "ebd266dd51de8f4dd99c9b4731e35b8340734cda"
+                 },
+                 {
+                     "file":  "astikorcarts-1.16.5-1.1.1.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/astikorcarts-1.16.5-1.1.1.jar",
+                     "size":  254988,
+                     "sha1":  "161fe91e8b4472df9bc4c69e73dc695f81de356b"
+                 },
+                 {
+                     "file":  "auudio_forge_1.0.3-1_MC_1.16.2-1.16.5.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/auudio_forge_1.0.3-1_MC_1.16.2-1.16.5.jar",
+                     "size":  27538,
+                     "sha1":  "c907411c7c977b171b6d235de501c80087eb6cfa"
+                 },
+                 {
+                     "file":  "BetterDungeons-1.16.4-1.2.1.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/BetterDungeons-1.16.4-1.2.1.jar",
+                     "size":  510439,
+                     "sha1":  "b20537329907a708f5210f787adf36ff2e7fb753"
+                 },
+                 {
+                     "file":  "BetterMineshafts-Forge-1.16.4-2.0.4.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/BetterMineshafts-Forge-1.16.4-2.0.4.jar",
+                     "size":  289307,
+                     "sha1":  "2f53b9506535732236a2379a99b52eab9b4fe403"
+                 },
+                 {
+                     "file":  "bettervillage-forge-1.16.5-3.2.0.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/bettervillage-forge-1.16.5-3.2.0.jar",
+                     "size":  2012870,
+                     "sha1":  "e0bbaefe589de43a1ff11cb6bafd6389d9fe351a"
+                 },
+                 {
+                     "file":  "byg-1.3.5.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/byg-1.3.5.jar",
+                     "size":  10314611,
+                     "sha1":  "66e10e07259f61c9fec908e2a33a0aa680b1c571"
+                 },
+                 {
+                     "file":  "carryon-1.16.5-1.15.6.24.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/carryon-1.16.5-1.15.6.24.jar",
+                     "size":  321769,
+                     "sha1":  "f6abb530be1cd5eaa1daf3c23a364992032bcafb"
+                 },
+                 {
+                     "file":  "citadel-1.8.1-1.16.5.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/citadel-1.8.1-1.16.5.jar",
+                     "size":  482439,
+                     "sha1":  "cf60d0fc6b6d1357832c64d665870f555f23e19b"
+                 },
+                 {
+                     "file":  "cloth-config-4.17.101-forge.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/cloth-config-4.17.101-forge.jar",
+                     "size":  1452545,
+                     "sha1":  "56bcf4bcb80ed8701436f36d24be72fbec3f944f"
+                 },
+                 {
+                     "file":  "Clumps-6.0.0.28.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/Clumps-6.0.0.28.jar",
+                     "size":  18397,
+                     "sha1":  "4992a8d2d0d0c8d01f72f2a55af3e625c94e7db2"
+                 },
+                 {
+                     "file":  "CMDCam_v1.5.24_mc1.16.5_1.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/CMDCam_v1.5.24_mc1.16.5_1.jar",
+                     "size":  82251,
+                     "sha1":  "13562f8a505dedac2c304c729b1c12fdb424ed77"
+                 },
+                 {
+                     "file":  "CreativeCore_v2.2.1_mc1.16.5 (1).jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/CreativeCore_v2.2.1_mc1.16.5%20(1).jar",
+                     "size":  631207,
+                     "sha1":  "3ebaf255fd6aff4fc3e25422981a2f07b4dc4cd3"
+                 },
+                 {
+                     "file":  "CTM-MC1.16.1-1.1.2.6.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/CTM-MC1.16.1-1.1.2.6.jar",
+                     "size":  186068,
+                     "sha1":  "c097e077974a2c84c4309edfe91d76f6bdc90d4c"
+                 },
+                 {
+                     "file":  "curios-forge-1.16.5-4.1.0.0 (1).jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/curios-forge-1.16.5-4.1.0.0%20(1).jar",
+                     "size":  291897,
+                     "sha1":  "44cb4b783bf194b092e3986e40f9d78501f51ae2"
+                 },
+                 {
+                     "file":  "CustomNPCs-1.16.5.20220515.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/CustomNPCs-1.16.5.20220515.jar",
+                     "size":  12457390,
+                     "sha1":  "868c476be34bac92bc4f98d864a8d62c3792817d"
+                 },
+                 {
+                     "file":  "dawnoftime_builder_edition-1.16.5-1.2.7.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/dawnoftime_builder_edition-1.16.5-1.2.7.jar",
+                     "size":  2114257,
+                     "sha1":  "5f8ca3ebeee3903ae64bcee0b42708e477871226"
+                 },
+                 {
+                     "file":  "decorative_blocks-1.16.4-1.7.2.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/decorative_blocks-1.16.4-1.7.2.jar",
+                     "size":  576443,
+                     "sha1":  "b2f1cc7ce9556364bc8fb74b1fed0bd5e8550c5b"
+                 },
+                 {
+                     "file":  "drippyloadingscreen_forge_2.2.2_MC_1.16.5.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/drippyloadingscreen_forge_2.2.2_MC_1.16.5.jar",
+                     "size":  126787,
+                     "sha1":  "07302829966bdcb20551aee730ce9b49f4d3b5f0"
+                 },
+                 {
+                     "file":  "fancymenu_forge_2.14.9_MC_1.16.2-1.16.5.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/fancymenu_forge_2.14.9_MC_1.16.2-1.16.5.jar",
+                     "size":  1322894,
+                     "sha1":  "985c454fb36cf79ecf7942c8ae66186ae74a5264"
+                 },
+                 {
+                     "file":  "fm_audio_extension_forge_1.1.1_MC_1.16.2-1.16.5.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/fm_audio_extension_forge_1.1.1_MC_1.16.2-1.16.5.jar",
+                     "size":  80737,
+                     "sha1":  "ba5e22929f612daaec853a80e764088f8f842a99"
+                 },
+                 {
+                     "file":  "geckolib-forge-1.16.5-3.0.106 (1).jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/geckolib-forge-1.16.5-3.0.106%20(1).jar",
+                     "size":  3559283,
+                     "sha1":  "14940646d175f8704d8e06d96258b12fd645e67d"
+                 },
+                 {
+                     "file":  "gravestone-1.16.5-1.0.6.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/gravestone-1.16.5-1.0.6.jar",
+                     "size":  234677,
+                     "sha1":  "80c89251cae7e5b0f0db857941db744823d47090"
+                 },
+                 {
+                     "file":  "Jade-1.16.4-2.8.3 (1).jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/Jade-1.16.4-2.8.3%20(1).jar",
+                     "size":  260212,
+                     "sha1":  "a0ff82f4d3060ca5579bea4138bffffcba11173c"
+                 },
+                 {
+                     "file":  "jei-1.16.5-7.7.1.152.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/jei-1.16.5-7.7.1.152.jar",
+                     "size":  828677,
+                     "sha1":  "3cc5fb94d2225af367a04fbc8b288644d6e8ac1b"
+                 },
+                 {
+                     "file":  "journeymap-1.16.5-5.8.5p6.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/journeymap-1.16.5-5.8.5p6.jar",
+                     "size":  6693593,
+                     "sha1":  "5245221653a0113713a7261898b49f71b779b6c8"
+                 },
+                 {
+                     "file":  "konkrete_forge_1.6.1_MC_1.16.2-1.16.5.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/konkrete_forge_1.6.1_MC_1.16.2-1.16.5.jar",
+                     "size":  643559,
+                     "sha1":  "13ea55667d6b85e67e2f17a739f483c0e8df122e"
+                 },
+                 {
+                     "file":  "libraryferret-forge-1.16.5-4.0.0.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/libraryferret-forge-1.16.5-4.0.0.jar",
+                     "size":  158162,
+                     "sha1":  "9ffb79484c06d2fcab80d103a16a6f6b2426d0e6"
+                 },
+                 {
+                     "file":  "ManyIdeasCore-1.16.5-1.1.0.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/ManyIdeasCore-1.16.5-1.1.0.jar",
+                     "size":  840312,
+                     "sha1":  "1afef335f77843c0fb86602061aeb8fbfa8105d3"
+                 },
+                 {
+                     "file":  "ManyIdeasDoors-1.16.5-1.1.1.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/ManyIdeasDoors-1.16.5-1.1.1.jar",
+                     "size":  2635989,
+                     "sha1":  "b07d173af6ec6bd58bdaf26fab1309e181af2f5a"
+                 },
+                 {
+                     "file":  "mcw-bridges-2.0.2-mc1.16.5.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/mcw-bridges-2.0.2-mc1.16.5.jar",
+                     "size":  661022,
+                     "sha1":  "e3aabe960a463b60925ae5e59344affb402bd543"
+                 },
+                 {
+                     "file":  "mcw-doors-1.0.3-mc1.16.5.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/mcw-doors-1.0.3-mc1.16.5.jar",
+                     "size":  877165,
+                     "sha1":  "2723f8b2a6b0d4bddecd626f1ccb153be6c93324"
+                 },
+                 {
+                     "file":  "mcw-fences-1.0.3-mc1.16.5.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/mcw-fences-1.0.3-mc1.16.5.jar",
+                     "size":  232883,
+                     "sha1":  "9909220854db49863126010c4a221a9ecc418787"
+                 },
+                 {
+                     "file":  "mcw-furniture-2.0.1-mc1.16.5.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/mcw-furniture-2.0.1-mc1.16.5.jar",
+                     "size":  1567424,
+                     "sha1":  "171d380365c0911c1a98ff3dfdb5bd94e6f0ccab"
+                 },
+                 {
+                     "file":  "mcw-lights-1.0.0-mc1.16.5.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/mcw-lights-1.0.0-mc1.16.5.jar",
+                     "size":  514672,
+                     "sha1":  "27afae5faafba793a348464ba19cb6b207fbd149"
+                 },
+                 {
+                     "file":  "mcw-paths-1.0.0-mc1.16.5.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/mcw-paths-1.0.0-mc1.16.5.jar",
+                     "size":  168028,
+                     "sha1":  "1d986baa89473e51c5e1825a1e346b061e0fd896"
+                 },
+                 {
+                     "file":  "mcw-windows-1.0.3-mc1.16.5.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/mcw-windows-1.0.3-mc1.16.5.jar",
+                     "size":  623920,
+                     "sha1":  "8abef6a7bd12491359d18fd7ee2fcbec920babe4"
+                 },
+                 {
+                     "file":  "memoryleakfix-forge-pre1.17-1.1.5.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/memoryleakfix-forge-pre1.17-1.1.5.jar",
+                     "size":  225324,
+                     "sha1":  "99658ba320539c41e4c4c4de5f2e8c1f40985bff"
+                 },
+                 {
+                     "file":  "MouseTweaks-2.14-mc1.16.2.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/MouseTweaks-2.14-mc1.16.2.jar",
+                     "size":  58249,
+                     "sha1":  "5f2366c650c102c71e98c9445f86a266ba20e1e4"
+                 },
+                 {
+                     "file":  "notenoughcrashes-4.1.4+1.16.5-forge.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/notenoughcrashes-4.1.4%2B1.16.5-forge.jar",
+                     "size":  178345,
+                     "sha1":  "29320598177149b2236bd06269fe9b754f62a7a0"
+                 },
+                 {
+                     "file":  "observerlib-1.16.5-1.5.3.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/observerlib-1.16.5-1.5.3.jar",
+                     "size":  150815,
+                     "sha1":  "a5136bf50a6dba827ceb0e80cd1118bcba193a27"
+                 },
+                 {
+                     "file":  "OptiFine_1.16.5_HD_U_G8_MOD.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/OptiFine_1.16.5_HD_U_G8_MOD.jar",
+                     "size":  5520538,
+                     "sha1":  "aded180cba57bb83bd6698f7fe68f8561c2af52c"
+                 },
+                 {
+                     "file":  "pamhc2crops-1.16.3-1.0.2.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/pamhc2crops-1.16.3-1.0.2.jar",
+                     "size":  804052,
+                     "sha1":  "0bfb58f8d02961527617c6453c0193c4da21bbf6"
+                 },
+                 {
+                     "file":  "pamhc2foodcore-1.16.3-1.0.2.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/pamhc2foodcore-1.16.3-1.0.2.jar",
+                     "size":  328828,
+                     "sha1":  "906cb61b2fc1d5017bb825ffc0de6577ebbf2fbd"
+                 },
+                 {
+                     "file":  "pamhc2foodextended-1.16.3-1.0.4.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/pamhc2foodextended-1.16.3-1.0.4.jar",
+                     "size":  1926268,
+                     "sha1":  "b34321cf2013ff181fe4d76769f6d4da1475b3be"
+                 },
+                 {
+                     "file":  "pamhc2trees-1.16.3-1.0.1.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/pamhc2trees-1.16.3-1.0.1.jar",
+                     "size":  545339,
+                     "sha1":  "fb80138375c2f6f575a99f8ea022b0507ab39d75"
+                 },
+                 {
+                     "file":  "plasmovoice-forge-1.16-1.2.19.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/plasmovoice-forge-1.16-1.2.19.jar",
+                     "size":  4974313,
+                     "sha1":  "2f5fc47d6ceb90d2ea6f4a9a7232c1c0e8ab2641"
+                 },
+                 {
+                     "file":  "PlayerRevive_v2.0.0-pre04_mc1.16.5 (1).jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/PlayerRevive_v2.0.0-pre04_mc1.16.5%20(1).jar",
+                     "size":  5276347,
+                     "sha1":  "dce68b51cc811e30b7b826ee41769864e4ecd5ca"
+                 },
+                 {
+                     "file":  "polymorph-forge-1.16.5-0.41.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/polymorph-forge-1.16.5-0.41.jar",
+                     "size":  269665,
+                     "sha1":  "528597bed3c5ef3e75507b7e606250d6dcd8a9f4"
+                 },
+                 {
+                     "file":  "RecipesLibrary-1.16.5-2.0.0.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/RecipesLibrary-1.16.5-2.0.0.jar",
+                     "size":  51749,
+                     "sha1":  "45c8d5efb544e48bb0079d43f611be0a19056216"
+                 },
+                 {
+                     "file":  "saturn-mc1.16.5-0.0.3.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/saturn-mc1.16.5-0.0.3.jar",
+                     "size":  20845,
+                     "sha1":  "369084c7781b208982fc1a957ffdfcdbd3059de1"
+                 },
+                 {
+                     "file":  "selene-1.16.5-1.9.0.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/selene-1.16.5-1.9.0.jar",
+                     "size":  218460,
+                     "sha1":  "bffec3d3ec6bc76858c1dc5d7624c564a7d437ce"
+                 },
+                 {
+                     "file":  "SereneSeasons-1.16.5-4.0.1.130-universal.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/SereneSeasons-1.16.5-4.0.1.130-universal.jar",
+                     "size":  148212,
+                     "sha1":  "ab21168e84c05f5b465bbbf6e06d0d3ae438dacc"
+                 },
+                 {
+                     "file":  "smallships-1.16.5-1.10.1.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/smallships-1.16.5-1.10.1.jar",
+                     "size":  2400243,
+                     "sha1":  "5ab382fd70a7130c688855d44c0d0ee80ab98956"
+                 },
+                 {
+                     "file":  "smoothboot-forge-1.16.4-1.2.2.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/smoothboot-forge-1.16.4-1.2.2.jar",
+                     "size":  84744,
+                     "sha1":  "483f6d696b5166fd0f3fbf6b2e8138bc39db2660"
+                 },
+                 {
+                     "file":  "supplementaries-1.16.5-0.17.12b.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/supplementaries-1.16.5-0.17.12b.jar",
+                     "size":  13859311,
+                     "sha1":  "9ea1781d00d54e416e1255acb6f84d132ab04ba0"
+                 },
+                 {
+                     "file":  "upgradedcore-1.16.5-1.1.0.3-release.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/upgradedcore-1.16.5-1.1.0.3-release.jar",
+                     "size":  29447,
+                     "sha1":  "d8efebc5c21be65362fa58049ba30b43f1bee320"
+                 },
+                 {
+                     "file":  "upgradednetherite-1.16.5-2.1.0.1-release.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/upgradednetherite-1.16.5-2.1.0.1-release.jar",
+                     "size":  1066478,
+                     "sha1":  "9e159930e5cd7f94d3a6ba45a8ad364f296536c1"
+                 },
+                 {
+                     "file":  "useful_backpacks-1.16.5-1.12.1.103.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/useful_backpacks-1.16.5-1.12.1.103.jar",
+                     "size":  172481,
+                     "sha1":  "98e4a26bf19eb95beacdede33a237022c1969aa8"
+                 },
+                 {
+                     "file":  "u_team_core-1.16.5-3.2.1.258.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/u_team_core-1.16.5-3.2.1.258.jar",
+                     "size":  398201,
+                     "sha1":  "e7c71842fc008502feabe70c1d62ddf749335228"
+                 },
+                 {
+                     "file":  "YungsApi-1.16.4-Forge-13.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/YungsApi-1.16.4-Forge-13.jar",
+                     "size":  106058,
+                     "sha1":  "a9e45884b53d35d3a28110a398c0dc87a4accf6a"
+                 },
+                 {
+                     "file":  "YungsBridges-Forge-1.16.4-1.0.1.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/YungsBridges-Forge-1.16.4-1.0.1.jar",
+                     "size":  80085,
+                     "sha1":  "d8ccc49262bb88787dfa11b26bc811685e190551"
+                 },
+                 {
+                     "file":  "YungsExtras-Forge-1.16.4-1.0.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/YungsExtras-Forge-1.16.4-1.0.jar",
+                     "size":  64256,
+                     "sha1":  "012654aa344d84fc3fb84ba744efd27cd2374d9e"
+                 },
+                 {
+                     "file":  "[1.16.5]-Epic-Knights-7.12.jar",
+                     "url":  "https://raw.githubusercontent.com/tioloporros-hash/roman-launcher/main/ROMANLIFE-Launcher-Base/romanlife-launcher/pack/mods/%5B1.16.5%5D-Epic-Knights-7.12.jar",
+                     "size":  2423663,
+                     "sha1":  "12c695cde3fa3d6f9e60ff1bac526ebc70f71add"
+                 }
+             ],
+    "optional":  [
+
+                 ],
+    "overrides":  [
+
+                  ]
+}

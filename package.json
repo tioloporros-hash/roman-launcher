@@ -1,0 +1,46 @@
+{
+  "name": "romanlife-launcher",
+  "productName": "ROMANLIFE III",
+  "version": "0.1.0",
+  "description": "Launcher oficial de ROMANLIFE III para Minecraft 1.16.5 Forge",
+  "main": "src/main.js",
+  "author": "ROMANLIFE III",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "dependencies": {
+    "minecraft-launcher-core": "^3.18.2",
+    "msmc": "^5.0.5"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "es.romanlife.launcher",
+    "productName": "ROMANLIFE III",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "public/**/*",
+      "pack/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "allowScripts": {
+    "electron@33.4.11": true
+  }
+}
