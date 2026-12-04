@@ -1,0 +1,38 @@
+
+name: Build ROMANLIFE III
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+
+    defaults:
+      run:
+        working-directory: ROMANLIFE-Launcher-Base/romanlife-launcher
+
+    steps:
+      - name: Descargar código
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Instalar dependencias
+        run: npm install --no-audit --no-fund
+
+      - name: Crear instalador
+        run: npm run dist
+
+      - name: Guardar instalador
+        uses: actions/upload-artifact@v4
+        with:
+          name: ROMANLIFE-III-Windows
+          path: ROMANLIFE-Launcher-Base/romanlife-launcher/dist/*.exe
+          if-no-files-found: error
